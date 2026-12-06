@@ -53,18 +53,18 @@ export default function Contact() {
         <div className=" absolute flex-row lg:flex mx-10 mt-80 gap-24" >
 
           <div className="mt-5 md:mt-0 text-center" >
-            <h2 className="text-xl font-bold text-black">Open Hours</h2>
-            <p className="text-md md:text-lg font-semibold text-black">Mon-Sat: 10.00 AM - 08.00 PM</p>
+            <h2 className="text-xl font-bold text-blue-950">Open Hours</h2>
+            <p className="text-md md:text-lg font-semibold text-blue-900">Mon-Sat: 10.00 AM - 08.00 PM</p>
             <p className="text-md md:text-lg font-semibold text-black">Sun: 10.00 AM - 04.00 PM</p>
           </div>
           <div className="mt-5 md:mt-0 text-center" >
-            <h2 className="text-xl font-bold text-black">LOCATION</h2>
-            <p className="text-md md:text-lg font-semibold text-black">Patna, Bihar(IN)</p>
+            <h2 className="text-xl font-bold text-blue-900">LOCATION</h2>
+            <p className="text-md md:text-lg font-semibold text-blue-900">Patna, Bihar(IN)</p>
           </div>
           <div className="mb-5 mt-5 md:mt-0 text-center" >
-            <h2 className="text-xl font-bold text-black">Contact</h2>
-            <p className="text-md md:text-lg font-semibold text-black">Email: kaultantra@gmail.com</p>
-            <p className="text-md md:text-lg font-semibold text-black">Tel: +91-9934418459</p>
+            <h2 className="text-xl font-bold text-blue-950">Contact</h2>
+            <p className="text-md md:text-lg font-semibold text-bblue-900">Email: kaultantra@gmail.com</p>
+            <p className="text-md md:text-lg font-semibold text-blue-900">Tel: +91-9934418459</p>
           </div>
         </div>
       </div>
