@@ -21,8 +21,8 @@ const localizer = dateFnsLocalizer({
 const events = [
   {
     title: "Guru Purnima and Diksha Mahotsava",
-    start: new Date(2026, 6, 29, 6, 0),
-    end: new Date(2026, 6, 29, 17, 30),
+    start: new Date(2027, 6, 18, 6, 0),
+    end: new Date(2027, 6, 18, 18, 0),
   },
 ];
 
